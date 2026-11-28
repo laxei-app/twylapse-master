@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "revision": 16,
+  "revision": 17,
   "updated": "2026-11-10",
   "files": [
     {
       "name": "cameras.json",
-      "size": 41306,
-      "sha256": "7a3ff388586ebc64834fee058b32673e4c648dba8306add708636fc2f48e27ab",
+      "size": 41346,
+      "sha256": "603647c8cccc4da298db0f7740aa372503289db1b4022913d8bc9d03d4f36995",
       "count": 38
     },
     {
