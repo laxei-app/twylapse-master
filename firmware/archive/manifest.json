@@ -4,20 +4,20 @@
     {
       "id": "stick-s3",
       "name": "M5StickS3",
-      "version": "0.6.1",
+      "version": "0.6.4",
       "build": "release",
-      "file": "tlp-edge-stick-s3-0.6.1-relink.zip",
-      "size": 39852006,
-      "sha256": "b4e73b5b31a9d1082812609aa6d357893fb6b5e783ab3ea1a933d20f63b9bbdb"
+      "file": "tlp-edge-stick-s3-0.6.4-relink.zip",
+      "size": 39853366,
+      "sha256": "756e57ae38250b88b1893818bfa4583687ac3a0043344896a9494f4e1173480c"
     },
     {
       "id": "core-s3",
       "name": "M5Stack CoreS3",
-      "version": "0.6.1",
+      "version": "0.6.4",
       "build": "release",
-      "file": "tlp-edge-core-s3-0.6.1-relink.zip",
-      "size": 39847253,
-      "sha256": "f4bb1f6a539fb4c4f57bd05a32d7a5017fb964c2e4a334f32d134b52043f4a2a"
+      "file": "tlp-edge-core-s3-0.6.4-relink.zip",
+      "size": 39848562,
+      "sha256": "736053d70c35001dd3f567c23e965f9446b9fe296ee184ff4c70b5ecbe29cb8e"
     }
   ]
 }

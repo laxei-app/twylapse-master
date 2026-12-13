@@ -7,24 +7,24 @@
       "name": "M5StickS3",
       "chip": "esp32s3",
       "flashSize": "8MB",
-      "version": "0.6.1",
+      "version": "0.6.4",
       "build": "release",
       "file": "tlp-edge-stick-s3.bin",
       "offset": 0,
-      "size": 2671632,
-      "sha256": "01f347028735369855a167853c7aa54664d92b7ec5b9d19bb818424e95c6cac3"
+      "size": 2671792,
+      "sha256": "a46f83498591b3326a0ea162ba80dd9fa9d36c53b4b768c4cf4225eaffef6e38"
     },
     {
       "id": "core-s3",
       "name": "M5Stack CoreS3",
       "chip": "esp32s3",
       "flashSize": "16MB",
-      "version": "0.6.1",
+      "version": "0.6.4",
       "build": "release",
       "file": "tlp-edge-core-s3.bin",
       "offset": 0,
-      "size": 2718832,
-      "sha256": "a9b5e87dad245977bfef69f14fcabdab29dc75397b2e2392e0843bc0723e2d6a"
+      "size": 2719008,
+      "sha256": "6560ada659a184588851d1c544cee515ff97a583065de6179bbcfa14c5dd47d0"
     }
   ]
 }
