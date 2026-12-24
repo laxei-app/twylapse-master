@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-25",
   "edge": [
     {
       "id": "stick-s3",
       "name": "M5StickS3",
       "chip": "esp32s3",
       "flashSize": "8MB",
-      "version": "0.6.4",
+      "version": "0.6.9",
       "build": "release",
       "file": "tlp-edge-stick-s3.bin",
       "offset": 0,
-      "size": 2671792,
-      "sha256": "a46f83498591b3326a0ea162ba80dd9fa9d36c53b4b768c4cf4225eaffef6e38"
+      "size": 2674272,
+      "sha256": "97ea8f810abc0483f1174c58b52bbb6a2c8882841a46ddcfccde2beaa7aaf28b"
     },
     {
       "id": "core-s3",
       "name": "M5Stack CoreS3",
       "chip": "esp32s3",
       "flashSize": "16MB",
-      "version": "0.6.4",
+      "version": "0.6.9",
       "build": "release",
       "file": "tlp-edge-core-s3.bin",
       "offset": 0,
-      "size": 2719008,
-      "sha256": "6560ada659a184588851d1c544cee515ff97a583065de6179bbcfa14c5dd47d0"
+      "size": 2721424,
+      "sha256": "2bb3f49136d64c803b071988fe2199f8fc780b82c5aa23848c92157df500fc1d"
     }
   ]
 }
